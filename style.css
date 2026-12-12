@@ -1,0 +1,88 @@
+
+/* KHALEXA - Main Website Design */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F8F5EF;
+  color: #40382F;
+}
+
+/* Header */
+
+header {
+  padding: 30px 8%;
+  text-align: center;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  letter-spacing: 5px;
+  color: #806B50;
+}
+
+/* Hero Section */
+
+main {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+main h2 {
+  max-width: 750px;
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: normal;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+main p {
+  font-size: 16px;
+  color: #80766A;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+main a {
+  display: inline-block;
+  background-color: #806B50;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 16px 34px;
+  letter-spacing: 1px;
+  font-size: 13px;
+  transition: background-color 0.3s ease;
+}
+
+main a:hover {
+  background-color: #5F4E3B;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+  header {
+    padding: 25px 5%;
+  }
+
+  main {
+    min-height: 75vh;
+  }
+
+  main p {
+    font-size: 14px;
+  }
+}
