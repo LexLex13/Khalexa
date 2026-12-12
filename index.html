@@ -1,24 +1,269 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Khalexa | Digital Invitations</title>
-  <meta name="description" content="Create elegant digital invitations for every celebration.">
-  <link rel="stylesheet" href="style.css">
+  <title>Digital Invitations</title>
+  <meta name="description" content="Beautiful digital invitations for life's most meaningful moments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header>
-    <h1>Khalexa</h1>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="wordmark" data-brand>Khalexa</a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#templates">Templates</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h2>Every celebration begins with an invitation.</h2>
-    <p>Beautiful digital invitations for life's most meaningful moments.</p>
-    <a href="#occasions">Create your invitation</a>
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Every celebration begins with an invitation.</h1>
+          <p class="lead">Beautiful digital invitations for life's most meaningful moments.</p>
+          <a class="btn btn-primary" href="#occasions">Create Your Invitation</a>
+        </div>
+        <!-- Temporary artwork shows by default.
+             To use a real photo, add images/hero.jpg — it automatically replaces the artwork. -->
+        <div class="hero-image photo" data-art="hero" style="--img:url('images/hero.jpg')"
+             role="img" aria-label="Wedding rings framed by an arch of flowers"></div>
+      </div>
+    </section>
+
+    <!-- ============ FIVE STEPS ============ -->
+    <section class="steps" aria-labelledby="steps-title">
+      <div class="container">
+        <h2 id="steps-title" class="section-title">How it works</h2>
+        <ol class="steps-list">
+          <li class="reveal">
+            <span class="step-num">1</span>
+            <h3>Pick an Occasion</h3>
+            <p>Choose the celebration you are preparing for.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">2</span>
+            <h3>Choose from Our Templates</h3>
+            <p>Explore our invitation designs.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">3</span>
+            <h3>Input Your Information</h3>
+            <p>Personalize your invitation with event details, photographs, and other information.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">4</span>
+            <h3>Pay</h3>
+            <p>Choose your plan and complete payment.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">5</span>
+            <h3>Receive Your Shareable Invitation Link</h3>
+            <p>Once payment is verified, your invitation becomes active and ready to share.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">About</h2>
+        <p class="body-large">
+          <span data-brand>Khalexa</span> helps you create a digital invitation that looks the way your celebration feels.
+          Pick a design, add your details and photographs, and share one link with your guests.
+        </p>
+        <p>
+          We support weddings, debuts, birthdays, baptisms, anniversaries, engagements, baby showers,
+          corporate events, and other celebrations, in English and Filipino.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ OCCASIONS ============ -->
+    <section id="occasions" class="section section-blush">
+      <div class="container">
+        <h2 class="section-title">Occasions</h2>
+        <p class="section-intro">Every celebration deserves its own invitation.</p>
+
+        <!-- Temporary artwork shows by default.
+             To use real photos, add files to an "images" folder with the names below. -->
+        <ul class="occasion-grid">
+          <li class="occasion photo" data-art="wedding"     style="--img:url('images/wedding.jpg')"><span>Weddings</span></li>
+          <li class="occasion photo" data-art="debut"       style="--img:url('images/debut.jpg')"><span>Debuts</span></li>
+          <li class="occasion photo" data-art="birthday"    style="--img:url('images/birthday.jpg')"><span>Birthdays</span></li>
+          <li class="occasion photo" data-art="baptism"     style="--img:url('images/baptism.jpg')"><span>Baptisms</span></li>
+          <li class="occasion photo" data-art="anniversary" style="--img:url('images/anniversary.jpg')"><span>Anniversaries</span></li>
+          <li class="occasion photo" data-art="engagement"  style="--img:url('images/engagement.jpg')"><span>Engagements</span></li>
+          <li class="occasion photo" data-art="babyshower"  style="--img:url('images/baby-shower.jpg')"><span>Baby showers</span></li>
+          <li class="occasion photo" data-art="corporate"   style="--img:url('images/corporate.jpg')"><span>Corporate events</span></li>
+          <li class="occasion photo" data-art="other"       style="--img:url('images/other.jpg')"><span>Other celebrations</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TEMPLATES (placeholder until Phase 2) ============ -->
+    <section id="templates" class="section section-sage">
+      <div class="container narrow">
+        <h2 class="section-title">Templates</h2>
+        <p class="body-large">Our template gallery is being prepared. Designs for each occasion will appear here.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Pricing</h2>
+        <p class="section-intro">Choose a plan, then choose how long your invitation stays active. The minimum is 30 days.</p>
+
+        <div class="plans">
+          <article class="plan plan-1">
+            <h3>Simple</h3>
+            <p class="plan-sub">Link only</p>
+            <ul>
+              <li>Personalized digital invitation</li>
+              <li>Unique shareable link</li>
+              <li>Template selection</li>
+              <li>Event information and photos</li>
+              <li>Design customization</li>
+            </ul>
+          </article>
+
+          <article class="plan plan-2">
+            <h3>Connected</h3>
+            <p class="plan-sub">Link + RSVP</p>
+            <ul>
+              <li>Everything in Simple</li>
+              <li>Guests confirm or decline</li>
+              <li>Plus One and attendee count</li>
+              <li>Optional extra questions and RSVP deadline</li>
+              <li>RSVP dashboard and Excel/CSV export</li>
+            </ul>
+          </article>
+
+          <article class="plan plan-3">
+            <h3>Private Event</h3>
+            <p class="plan-sub">Private link + RSVP</p>
+            <ul>
+              <li>Everything in Connected</li>
+              <li>Restricted invitation access</li>
+              <li>Individual guest usernames</li>
+              <li>Guest list import and management</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table class="price-table">
+            <caption class="visually-hidden">Prices by plan and validity</caption>
+            <thead>
+              <tr><th scope="col">Validity</th><th scope="col">Simple</th><th scope="col">Connected</th><th scope="col">Private Event</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">30 days</th><td>₱399</td><td>₱699</td><td>₱999</td></tr>
+              <tr><th scope="row">3 months</th><td>₱699</td><td>₱1,199</td><td>₱1,699</td></tr>
+              <tr><th scope="row">6 months</th><td>₱999</td><td>₱1,699</td><td>₱2,399</td></tr>
+              <tr><th scope="row">1 year</th><td>₱1,499</td><td>₱2,499</td><td>₱3,499</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Your validity period starts when your payment is verified and your invitation is activated. Custom durations will be available when you choose your plan.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section section-blush">
+      <div class="container narrow">
+        <h2 class="section-title">Frequently asked questions</h2>
+
+        <details>
+          <summary>Do I need an account to start?</summary>
+          <p>No. You can design your invitation first. You create an account when you are ready to save it and check out.</p>
+        </details>
+        <details>
+          <summary>How do I pay?</summary>
+          <p>You pay through GCash or bank transfer, then submit your payment reference number.</p>
+        </details>
+        <details>
+          <summary>When does my invitation become active?</summary>
+          <p>After our team verifies your payment. Please allow approximately 2–3 days. Verification may be completed sooner.</p>
+        </details>
+        <details>
+          <summary>Can I edit my invitation after it is active?</summary>
+          <p>Yes. Ordinary edits update your existing link, so you do not need to send a new one.</p>
+        </details>
+        <details>
+          <summary>What happens when my invitation expires?</summary>
+          <p>Your link shows a simple expired page. You can request an extension of at least 15 days.</p>
+        </details>
+        <details>
+          <summary>Can I make more than one invitation?</summary>
+          <p>Yes. One account can hold many invitations. Each has its own plan, payment, validity, and link.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Contact</h2>
+        <p class="body-large">Questions before you begin? Reach us here.</p>
+        <p id="contact-details" class="contact-details"></p>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final-cta">
+      <div class="container narrow center">
+        <h2>Ready to begin?</h2>
+        <p>Design your invitation first. Create an account only when you are ready to save it.</p>
+        <a class="btn btn-light" href="#occasions">Create Your Invitation</a>
+      </div>
+    </section>
+
   </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="wordmark" data-brand>Khalexa</a>
+        <p class="footer-tag">Beautiful digital invitations for life's most meaningful moments.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#templates">Templates</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> <span data-brand>Khalexa</span>. All rights reserved.</small>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
